@@ -1,0 +1,28 @@
+---
+layout: page
+permalink: /teaching/
+title: teaching
+nav: true
+nav_order: 2
+---
+
+## Instructor
+
+IÉSEG School of Management
+
+<ul class="entry-list">
+  <li><span>Business Process Flows</span><span class="when">2026–2027</span></li>
+  <li><span>Inventory Management</span><span class="when">2026–2027</span></li>
+  <li><span>Supply Chain Operations</span><span class="when">Spring 2026, Spring 2027</span></li>
+</ul>
+
+## Teaching assistant
+
+<ul class="entry-list">
+  <li><span>Optimizing Decisions for Personal and Business Development <span class="level">(undergraduate)</span></span><span class="when">Spring 2023</span></li>
+  <li><span>Global Supply Chain Management <span class="level">(MSc)</span></span><span class="when">Fall 2022</span></li>
+  <li><span>Service Engineering and Management <span class="level">(undergraduate)</span></span><span class="when">Spring 2020–2021, Fall 2022</span></li>
+  <li><span>Engineering Management <span class="level">(undergraduate)</span></span><span class="when">Spring 2022</span></li>
+  <li><span>Operation/Production Management <span class="level">(MSc)</span></span><span class="when">Spring 2021</span></li>
+  <li><span>Industrial Engineering and Decision Analytics <span class="level">(undergraduate)</span></span><span class="when">Fall 2020–2021</span></li>
+</ul>

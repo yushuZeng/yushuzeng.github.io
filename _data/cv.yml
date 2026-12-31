@@ -1,0 +1,67 @@
+cv:
+  name: Yushu Zeng
+  label: Assistant Professor of Operations Management
+  email: y.zeng@ieseg.fr
+  website: https://yushuzeng.github.io
+
+  sections:
+    Experience:
+      - company: IÉSEG School of Management
+        position: Assistant Professor of Operations Management
+        location: Lille, France
+        start_date: 2026-09
+      - company: IÉSEG School of Management
+        position: Postdoctoral Researcher in Operations Management
+        location: Lille, France
+        start_date: 2025-09
+        end_date: 2026-08
+
+    Education:
+      - institution: Hong Kong University of Science and Technology
+        area: Industrial Engineering and Decision Analytics
+        studyType: Ph.D.
+        location: Hong Kong
+        start_date: 2019
+        end_date: 2025
+      - institution: University of Science and Technology of China
+        area: Management Science
+        studyType: B.Sc.
+        location: Hefei, China
+        start_date: 2015
+        end_date: 2019
+      - institution: University of Washington, Foster School of Business
+        area: Information Systems and Operations Management
+        studyType: Summer Visiting Student
+        location: Seattle, USA
+        date: 2018
+
+    Publications:
+      - title: Outpatient appointment scheduling with decision-dependent unpunctual arrivals
+        publisher: Decision Sciences
+        releaseDate: 2026-09-30
+        url: https://doi.org/10.1111/deci.70049
+        summary: With Shenghai Zhou, Shuo Pang, and Haiyue Yu.
+
+    Interests:
+      - name: Applications
+        keywords:
+          - Economics of Information, Digitization, and Artificial Intelligence
+          - Socially Responsible Operations
+          - Operations–Marketing Interface
+          - Platform Operations
+      - name: Methodologies
+        keywords:
+          - Applied Econometrics and Causal Inference
+          - Machine Learning
+          - Natural Language Processing
+          - Game Theory
+
+    Skills:
+      - name: Programming
+        keywords: [Python, R, Stata, Matlab, Mathematica, C++, SQL]
+
+    Languages:
+      - name: Chinese
+        summary: Native
+      - name: English
+        summary: Fluent

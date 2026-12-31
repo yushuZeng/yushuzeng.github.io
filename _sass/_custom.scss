@@ -1,0 +1,64 @@
+// Small additions on top of al-folio
+
+h1.post-title {
+  color: var(--global-theme-color);
+}
+
+// Rows such as "INFORMS Annual Meeting ........ Oct 2024"
+.entry-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.25rem 1.5rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .when {
+    flex: none;
+    max-width: 50%;
+    text-align: right;
+    color: var(--global-text-color-light);
+  }
+
+  .level {
+    color: var(--global-text-color-light);
+  }
+}
+
+@media (max-width: 576px) {
+  .entry-list li {
+    flex-direction: column;
+  }
+
+  .entry-list .when {
+    max-width: none;
+    text-align: left;
+  }
+}
+
+// Own name in author lists
+.publications ol.bibliography li .author > em {
+  font-weight: 600;
+}
+
+// Text under the profile photo
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.95rem;
+  margin-top: 0.75rem;
+
+  p {
+    display: block;
+    margin: 0;
+  }
+}
+
+// Contact icons at the bottom of the home page
+.social .contact-icons {
+  font-size: 2.25rem;
+}
