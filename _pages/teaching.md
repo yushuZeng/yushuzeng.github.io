@@ -18,6 +18,8 @@ IÉSEG School of Management
 
 ## Teaching assistant
 
+Hong Kong University of Science and Technology
+
 <ul class="entry-list">
   <li><span>Optimizing Decisions for Personal and Business Development <span class="level">(undergraduate)</span></span><span class="when">Spring 2023</span></li>
   <li><span>Global Supply Chain Management <span class="level">(MSc)</span></span><span class="when">Fall 2022</span></li>
