@@ -11,10 +11,10 @@ nav_order: 2
 IÉSEG School of Management
 
 <ul class="entry-list">
-  <li><span>Supply Chain Operations <span class="level">(MSc)</span><span class="when">Spring 2026, Spring 2027</span></li>
-  <li><span>Supply Chain Operations <span class="level">(undergraduate)</span><span class="when">Spring 2027</span></li>
-  <li><span>Business Process Flows <span class="level">(MSc)</span><span class="when">Fall 2026</span></li>
-  <li><span>Inventory Management <span class="level">(MSc)</span><span class="when">Fall 2026</span></li>
+  <li><span>Supply Chain Operations <span class="level">(MSc)</span></span><span class="when">Spring 2026, Spring 2027</span></li>
+  <li><span>Supply Chain Operations <span class="level">(undergraduate)</span></span><span class="when">Spring 2027</span></li>
+  <li><span>Business Process Flows <span class="level">(MSc)</span></span><span class="when">Fall 2026</span></li>
+  <li><span>Inventory Management <span class="level">(MSc)</span></span><span class="when">Fall 2026</span></li>
 </ul>
 
 ## Teaching assistant
